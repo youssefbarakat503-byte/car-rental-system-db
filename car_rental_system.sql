@@ -86,13 +86,13 @@ INSERT INTO offices (office_name, city, address, phone) VALUES
 ('Nasr City Branch', 'Cairo', '28 Abbas El-Akkad St, Nasr City', '0222704400'),
 ('Borg El Arab Airport', 'Alexandria', 'Terminal 1 Arrivals Hall', '034512299');
 
--- حساب الأدمن (البريد: admin@carrental.com | كلمة المرور: password)
+-- كلمة المرور لجميع الحسابات التجريبية (الأدمن والعملاء): password
 INSERT INTO customers (full_name, email, phone, national_id, driver_license_no, password_hash, role) VALUES
 ('System Admin', 'admin@carrental.com', '01000000000', '00000000000000', 'ADMIN-001', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin'),
-('Youssef Barakat', 'youssef@example.com', '01011112222', '30611110200111', 'DL-90011', '', 'customer'),
-('Omar Hassan', 'omar.h@example.com', '01022223333', '30504120200222', 'DL-90022', '', 'customer'),
-('Khaled Mahmoud', 'khaled.m@example.com', '01033334444', '30409190200333', 'DL-90033', '', 'customer'),
-('Yassin Ali', 'yassin.a@example.com', '01044445555', '30512050200444', 'DL-90044', '', 'customer');
+('Youssef Barakat', 'youssef@example.com', '01011112222', '30611110200111', 'DL-90011', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'customer'),
+('Omar Hassan', 'omar.h@example.com', '01022223333', '30504120200222', 'DL-90022', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'customer'),
+('Khaled Mahmoud', 'khaled.m@example.com', '01033334444', '30409190200333', 'DL-90033', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'customer'),
+('Yassin Ali', 'yassin.a@example.com', '01044445555', '30512050200444', 'DL-90044', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'customer');
 
 INSERT INTO cars (office_id, brand, model, manufacture_year, plate_id, color, transmission, seats, daily_rate, car_status) VALUES
 (1, 'Toyota', 'Corolla', 2024, 'س ا ب 1234', 'Silver', 'Automatic', 5, 1400.00, 'Rented'),
