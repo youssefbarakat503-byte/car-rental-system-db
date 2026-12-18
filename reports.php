@@ -1,6 +1,9 @@
 <?php
 require_once "../config/db.php";
 
+require_once "../config/auth.php";
+require_admin();
+
 // قيم افتراضية للفلاتر
 $period_from = $_GET["period_from"] ?? "2026-12-15";
 $period_to = $_GET["period_to"] ?? "2026-12-25";
@@ -126,6 +129,7 @@ $stmt4->close();
         <a href="cars.php">Cars & Search</a>
         <a href="reservations.php">Reservations & Payments</a>
         <a href="reports.php">Reports</a>
+        <a href="logout.php">Logout</a>
     </nav>
 
     <form method="GET" action="reports.php">

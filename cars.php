@@ -1,6 +1,9 @@
 <?php
 require_once "../config/db.php";
 
+require_once "../config/auth.php";
+require_admin();
+
 $success_msg = "";
 $error_msg = "";
 
@@ -120,6 +123,7 @@ $cars_result = $stmt->get_result();
         <a href="cars.php">Cars & Search</a>
         <a href="reservations.php">Reservations & Payments</a>
         <a href="reports.php">Reports</a>
+        <a href="logout.php">Logout</a>
     </nav>
 
     <?php if ($success_msg !== ""): ?>

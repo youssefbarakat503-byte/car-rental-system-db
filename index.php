@@ -1,6 +1,10 @@
 <?php
 require_once "../config/db.php";
 
+require_once "../config/auth.php";
+require_admin();
+
+
 $total_offices = $conn->query("SELECT COUNT(*) AS cnt FROM offices")->fetch_assoc()['cnt'];
 $total_customers = $conn->query("SELECT COUNT(*) AS cnt FROM customers")->fetch_assoc()['cnt'];
 $total_cars = $conn->query("SELECT COUNT(*) AS cnt FROM cars")->fetch_assoc()['cnt'];
@@ -24,6 +28,8 @@ $active_reservations = $conn->query("SELECT COUNT(*) AS cnt FROM reservations WH
         <a href="cars.php">Cars & Search</a>
         <a href="reservations.php">Reservations & Payments</a>
         <a href="reports.php">Reports</a>
+        <a href="logout.php">Logout</a>
+
     </nav>
 
     <h2>System Overview</h2>

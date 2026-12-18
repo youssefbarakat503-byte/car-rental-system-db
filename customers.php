@@ -1,6 +1,9 @@
 <?php
 require_once "../config/db.php";
 
+require_once "../config/auth.php";
+require_admin();
+
 $success_msg = "";
 $error_msg = "";
 
@@ -76,6 +79,7 @@ $customers_result = $conn->query("SELECT customer_id, full_name, email, phone, n
                 <th>National ID</th>
                 <th>License No.</th>
                 <th>Created At</th>
+                <a href="logout.php">Logout</a>
             </tr>
         </thead>
         <tbody>
